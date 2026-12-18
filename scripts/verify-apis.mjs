@@ -62,7 +62,7 @@ if (!fs.existsSync(parsedFile)) {
 console.log('\n\x1b[1m2. App Store Connect API — live\x1b[0m');
 // ---------------------------------------------------------------------------
 const creds = resolveCredentials({
-  keyRef: process.env.ASC_KEY ?? 'keychain:prayertimes-asc',
+  keyRef: process.env.ASC_KEY ?? 'keychain:asc-api-key',
   issuerId: process.env.ASC_ISSUER_ID,
   keyId: process.env.ASC_KEY_ID,
 });
